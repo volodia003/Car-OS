@@ -1,0 +1,20 @@
+# One package per line. Only uncommented entries are proposed for disabling.
+# Review with scripts/optimize-headunit.sh SERIAL before --apply.
+com.lenovo.anyshare.gps
+com.bizhi.mogudongtai
+com.orchid.fishbowl
+
+# Optional apps. Uncomment only if unused.
+# com.estrongs.android.pop
+# com.txznet.txz
+# net.easyconn
+# com.nwd.android.calendarwidget
+# com.tasmanic.radio.fm
+# com.radio.fmradio
+# com.alexso.internetradio
+# com.radio.helloworld
+# com.google.android.youtube
+# com.infolink.limeiptv
+# com.vkontakte.android
+# com.mi.android.globalFileexplorer
+# com.sygic.aura
